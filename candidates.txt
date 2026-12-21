@@ -1,0 +1,17 @@
+Kriteria pilih: (1) akurasi 7 notes saja, floral heart cerah dominan, coffee+cacao middle sedang-kecil, almond+tonka+vanilla base manis; (2) gram realistis timbangan 0,01 g, total batch konsisten, konsentrat 15-20%; (3) urutan mixing/maceration/curing jelas untuk pemula; (4) patch-test + alergen/api; (5) padat <=1000 karakter; (6) pembuka berkesan, inspired-by eksplisit, bukan klaim dupe.
+
+KANDIDAT A — Floral-led, batch 50 g, konsentrat 18%
+Pembuka: white flowers over a warm kitchen-table gourmand base.
+Tuberose 2.30 g, jasmine sambac 1.90 g (floral heart terbesar), coffee 0.65 g, cacao 0.55 g (middle gelap tapi tidak overdosis), almond 1.00 g, tonka bean 0.80 g, vanilla 1.80 g (base manis; vanilla paling lembut jadi paling besar di base, tonka kuat jadi kecil). Konsentrat 9.00 g. Carrier (bukan notes): perfumer's alcohol 39.50 g + distilled water 1.50 g. Total tepat 50.00 g.
+Langkah: carrier dulu di botol kaca, larutkan tonka+vanilla+cacao, lalu coffee+almond, floral terakhir; tutup rapat, gelap sejuk, kocok harian, macerate 21 hari, saring coffee filter, istirahat 48 jam. Patch-test siku 24 jam, alergen almond/tonka, jauh api/mata/kulit luka.
+Nilai: akurasi notes paling pas (floral 4.20 g > base 3.60 g > middle 1.20 g), total rapi, aman, muat padat. Kelemahan: perlu kalimat hemat agar semua peringatan masuk.
+
+KANDIDAT B — Gourmand-led, batch 50 g, konsentrat 20%
+Vanilla 2.50 g, almond 1.80 g, tonka 1.40 g, coffee 1.20 g, cacao 1.00 g, tuberose 1.10 g, jasmine sambac 1.00 g; carrier alcohol 38.50 g + water 1.50 g = 50.00 g.
+Nilai: gram rapi dan langkah sama jelasnya, tetapi base+middle menenggelamkan floral heart; coffee/tonka/almond overdosis untuk pemula dan risiko alergen/coumarin lebih tinggi. Akurasi notes kalah dari A. Ditolak.
+
+KANDIDAT C — Light batch 30 g, konsentrat 15%
+Tuberose 1.35 g, jasmine sambac 1.10 g, vanilla 0.95 g, almond 0.45 g, tonka 0.30 g, coffee 0.20 g, cacao 0.15 g; carrier alcohol 24.60 g + water 0.90 g = 30.00 g.
+Nilai: floral dominan dan aman, tetapi bahan kecil 0.15-0.20 g lebih sulit ditimbang akurat pemula, coffee/cacao nyaris hilang sehingga middle Good Girl lemah, hasil akhir encer. Kalah substansi dari A. Ditolak.
+
+PILIHAN: Kandidat A. Alasan: satu-satunya yang sekaligus floral-led sesuai notes publik, middle terasa tanpa overdosis, base manis seimbang, total 50.00 g / 18% gampang diverifikasi, dan semua langkah+keamanan muat di bawah 1000 karakter.
